@@ -1,0 +1,92 @@
+/* style.css */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #4CAF50;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.label {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.output-box {
+  background: #ecf0f1;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 50px;
+  font-size: 16px;
+  margin-top: 8px;
+  white-space: pre-wrap;
+}
+
+.output-box.editable {
+  background: #fff;
+  border: 2px solid #4CAF50;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.output-box.editable:focus {
+  outline: none;
+  border-color: #45a049;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+#processBtn {
+  background: #2196F3;
+}
+
+#processBtn:hover:not(:disabled) {
+  background: #0b7dda;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #888;
+  font-size: 14px;
+}

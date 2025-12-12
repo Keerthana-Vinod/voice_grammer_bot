@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Grammar Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎙️ Voice Grammar Bot</h1>
+    <p>Speak in English — the bot will correct your grammar and reply back!</p>
+
+    <div class="controls">
+      <button id="startBtn">Start Talking 🎤</button>
+      <button id="stopBtn" disabled>Stop</button>
+      <p id="status">Idle</p>
+    </div>
+
+    <div class="section">
+      <p class="label">🗣️ You said: <span style="font-size: 0.85em; color: #666;">(editable)</span></p>
+      <textarea class="output-box editable" id="userText" placeholder="Your speech will appear here...">—</textarea>
+      <button id="processBtn" style="margin-top: 10px; display: none;">Process Text</button>
+    </div>
+
+    <div class="section">
+      <p class="label">✅ Corrected Sentence:</p>
+      <div class="output-box" id="correctedText">—</div>
+    </div>
+
+    <div class="section">
+      <p class="label">🤖 Bot Reply:</p>
+      <div class="output-box" id="botReply">—</div>
+    </div>
+
+    <p class="footer"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

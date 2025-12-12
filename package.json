@@ -1,0 +1,16 @@
+{
+  "name": "voice-grammar-bot",
+  "version": "1.0.0",
+  "description": "A voice-activated grammar correction bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2"
+  },
+  "author": "Keerthana Vinod",
+  "license": "MIT"
+}
